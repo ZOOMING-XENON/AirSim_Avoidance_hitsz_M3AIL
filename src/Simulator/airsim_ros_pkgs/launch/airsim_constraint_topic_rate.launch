@@ -1,0 +1,9 @@
+﻿<launch>
+  <arg name="in_topic"  default="/camera/image_raw"/>
+  <arg name="out_topic" default="/camera/image_throttled"/>
+  <arg name="rate"      default="10.0"/> <!-- Hz -->
+
+  <node pkg="topic_tools" type="throttle" name="throttle">
+    <param name="args" value="messages $(arg in_topic) $(arg rate) $(arg out_topic)"/>
+  </node>
+</launch>

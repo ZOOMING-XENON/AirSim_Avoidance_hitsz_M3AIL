@@ -1,0 +1,106 @@
+# environment parameters
+version: 1
+num_batches: 16
+num_threads: 4
+
+# train param
+device: cuda
+output_dir: ./results
+model_type: null
+
+# vit
+in_chans: 1
+embed_dim: 256
+patch_size: 16
+num_layers: 12
+num_heads: 8
+window_size: 5
+input_state_dim: 9
+output_state_dim: 10
+hidden_dim: 256
+ckpt_path: null
+resume_from_checkpoint: null
+
+# trainer
+num_iteration: 300000
+accumulate_step: 1
+learning_rate: 0.00015
+weight_decay: 0.01
+
+report_to: tensorboard,wandb
+# report_to: tensorboard
+
+# uav param
+traj_num: 1
+waypoints_num: 1
+takeoff_height: 2
+goal_height: 2
+goal_threshold: 4
+weight_distribute: [1.0, 1.0, 1.0]
+camera_scale: 4
+camera_pitch: 15        # in degree
+camera_x_offset: 0.46   # in m
+camera_y_offset: 0      # in m
+camera_z_offset: 0      # in m
+horizon_camera_fov: 90  # horizon camera fov  d435i: 80.11 airsim: 89.9036 w:128
+vertical_camera_fov: 60 # vertical camera fov d435i: 64.47 airsim: 73.6473 h: 96
+radio_range: 4            # planning horizon: 2 * radio_range
+goal_length: 10           # used for standardization of goal penalties (should >= 2 * radio_range)
+vel_max: 6
+vel_scale: 1
+depth_desired_rate: 15
+
+# traj gradient optimization parameters
+ply_file_path: "/mnt/c/Users/HITSZ/Desktop/Airsim_Datasets/Datasets/3" # path to the point cloud file
+ply_resolution: 0.2  # resolution of the point cloud
+ws: 0.0004   # smoothness cost
+wc: 0.01      # collision cost
+wg: 0.008     # goal cost
+wl: 0
+wv: 0         # vel cost
+
+# collision penalties
+alpha: 10.0
+d0: 1.2
+r: 0.6
+
+# dataset config
+pre_load: false
+img_width: 160
+img_height: 96
+# img_width: 640
+# img_height: 480
+dataset_path: "/mnt/c/Users/HITSZ/Desktop/Airsim_Datasets/Datasets/3"
+# vx_mean_unit: 1.5
+# vy_mean_unit: 0.0
+# vz_mean_unit: 0.0
+# vx_var_unit: 0.45
+# vy_var_unit: 0.45
+# vz_var_unit: 0.1
+# ax_mean_unit: 0.0
+# ay_mean_unit: 0.0
+# az_mean_unit: 0.0
+# ax_var_unit: 0.0278
+# ay_var_unit: 0.05
+# az_var_unit: 0.0278
+vx_mean_unit: 1.5  # vel_x: skewed distribution
+vy_mean_unit: 0.0
+vz_mean_unit: 0.0
+vx_var_unit: 0.15
+vy_var_unit: 0.45
+vz_var_unit: 0.1
+ax_mean_unit: 0.0
+ay_mean_unit: 0.0
+az_mean_unit: 0.0
+ax_var_unit: 0.0278
+ay_var_unit: 0.05
+az_var_unit: 0.0278
+# vx is specific setted
+
+# airsim simulation
+ctrl_dt: 0.02
+traj_topic: "/traj_data"
+cmd_topic: "/position_cmd"
+arrived_topic: "/airsim_node/drone_1/arrived"
+odom_topic: "/airsim_node/drone_1/odom_local_ros"
+depth_topic: "/airsim_node/drone_1/front_center/DepthPlanner"

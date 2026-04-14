@@ -1,0 +1,11 @@
+﻿<launch>
+	<arg name="uavname" default="airsim" />
+	<node name="control_node" pkg="uav_control" type="control_node" output="screen">
+        <remap from="~odom" to="/airsim_node/drone_1/odom_local_ros" />
+		<remap from="~cmd" to="/position_cmd" />
+		<remap from="~imu" to="/airsim_node/drone_1/imu/Imu" />
+		<remap from="~attitude_control" to="/airsim_node/drone_1/setpoint_raw/attitude" />
+        <rosparam command="load" file="$(find uav_control)/config/ctrl_params_$(arg uavname).yaml" />
+	</node>
+ 
+</launch>

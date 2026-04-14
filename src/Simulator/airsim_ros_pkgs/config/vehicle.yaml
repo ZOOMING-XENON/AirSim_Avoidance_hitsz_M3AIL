@@ -1,0 +1,61 @@
+all_cameras: ["front_center", "front_right", "front_left", "bottom_center", "back_center"]
+vehicles:
+  vehicle_name: ["drone_1"]
+  drone_1:
+    camera:
+      front_center:
+        enable: true
+        image_types: [1]
+        width: 640
+        height: 480
+    sensor:
+      Imu:
+        enable: true
+        sensor_name: "Imu"
+    position_controller:
+      enable: false
+      kpx: 0
+      kpy: 0
+      kpz: 0
+      kix: 0
+      kiy: 0
+      kiz: 0
+      kdx: 0
+      kdy: 0
+      kdz: 0
+    velocity_controller:
+      enable: false
+      kpx: 0
+      kpy: 0
+      kpz: 0
+      kix: 0
+      kiy: 0
+      kiz: 0
+      kdx: 0
+      kdy: 0
+      kdz: 0
+    anglelevel_controller:
+      enable: true
+      kpx: 2
+      kpy: 2
+      kpz: 2
+      kix: 0
+      kiy: 0
+      kiz: 0
+      kdx: 0
+      kdy: 0
+      kdz: 0
+    anglerate_controller:
+      enable: true
+      kpx: 0.2
+      kpy: 0.2
+      kpz: 0.2
+      kix: 0.01
+      kiy: 0.01
+      kiz: 0.01
+      kdx: 0.001
+      kdy: 0.001
+      kdz: 0.001
+
+
+

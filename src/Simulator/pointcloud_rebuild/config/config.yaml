@@ -1,0 +1,20 @@
+# 3D Rebuild Node Configuration
+# ==============================
+
+# 深度图参数
+max_depth: 50.0       # 最大深度 (米)
+min_depth: 0.1        # 最小深度 (米)
+
+# 点云处理参数
+voxel_size: 0.1        # 体素滤波大小 (米)
+enable_fusion: true    # 是否启用点云融合
+max_points: 10000000  # 最大累积点数
+
+# 相机话题 (根据你的设置)
+depth_topic: "/airsim_node/drone_1/front_center/DepthPlanner"
+camera_info_topic: "/airsim_node/drone_1/front_center/DepthPlanner/camera_info"
+odom_topic: "/airsim_node/drone_1/odom_local_ros"
+
+# 输出话题
+output_pointcloud: "/3d_rebuild/pointcloud"
+output_depth_pointcloud: "/3d_rebuild/depth_pointcloud"

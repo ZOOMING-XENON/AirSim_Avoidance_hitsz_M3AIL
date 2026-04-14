@@ -1,0 +1,37 @@
+﻿<launch>
+	<arg name="output" default="log" />
+	<arg name="is_vulkan" default="true" />
+	<!-- <arg name="host" default="172.22.96.1" /> -->
+	<arg name="host" default="172.29.64.1" />
+	<arg name="use_rosbag" default="false" />
+	<arg name="use_octomap" default="true" />
+	<arg name="use_foxglove" default="true" />
+	<arg name="use_depth_map" default="true" />
+	<arg name="use_traj_metric" default="true" />
+	<arg name="use_uav_control" default="true" />
+
+	<node name="airsim_node" pkg="airsim_ros_pkgs" type="airsim_node" output="screen">
+		<param name="host_ip" type="string" value="$(arg host)" />
+		<param name="is_vulkan" type="bool" value="$(arg is_vulkan)" />
+		<!-- frame_id  -->
+		<param name="world_frame_id" type="string" value="world_ned" />
+		<param name="odom_frame_id" type="string" value="odom_local_ros" />
+		<param name="odom_traj_visual_" type="bool" value="false" />
+		<param name="odom_path_topic_" type="string" value="/airsim_node/drone_1/odom_path" />
+		<!-- ROS timer rates. Note that timer callback will be processed at maximum possible rate,
+		upperbounded by the following ROS params -->
+		<param name="update_airsim_img_response_every_n_sec" type="double" value="0.05" />
+		<param name="update_airsim_state_every_n_sec" type="double" value="0.01" />
+		<param name="airsim_control_duration" type="double" value="0.1" />
+		<param name="update_lidar_every_n_sec" type="double" value="0.01" />
+		<param name="take_off_height" type="double" value="2" />
+		<!-- vehicle settings (camera ...) -->
+		<rosparam command="load" file="$(find airsim_ros_pkgs)/config/vehicle.yaml" />
+	</node>
+	<include if="$(arg use_foxglove)" file="$(find foxglove_bridge)/launch/foxglove_bridge.launch" />
+	<include if="$(arg use_depth_map)" file="$(find airsim_ros_pkgs)/launch/airsim_map_node.launch" />
+	<include if="$(arg use_traj_metric)" file="$(find airsim_ros_pkgs)/launch/airsim_traj_metric.launch" />
+	<include if="$(arg use_octomap)" file="$(find airsim_ros_pkgs)/launch/octomap.launch" />
+	<include if="$(arg use_rosbag)" file="$(find airsim_ros_pkgs)/launch/rosbag_record.launch" />
+	<include if="$(arg use_uav_control)" file="$(find uav_control)/launch/control_node.launch" />
+</launch>

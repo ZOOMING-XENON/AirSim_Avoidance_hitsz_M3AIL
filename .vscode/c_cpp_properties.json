@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/guoan/Aeroseek_Airsim_ROS/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/usr/include/**",
+        "/home/guoan/Aeroseek_Airsim_ROS/src/AirsimLib/AirLib/include",
+        "/home/guoan/Aeroseek_Airsim_ROS/src/AirsimLib/external/rpclib/rpclib-2.3.1/include",
+        "${workspaceFolder}/src/Simulator/**/include",
+        "${workspaceFolder}/src/Policy/Aeroseek/**/include"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

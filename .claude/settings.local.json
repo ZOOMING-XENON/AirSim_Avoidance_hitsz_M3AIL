@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd package.xml)",
+      "Bash(dir \"c:\\\\Users\\\\maofa\\\\Desktop\\\\Fzx_Areosim_reproducion\\\\Aeroseek_Airsim_ROS-main\\\\Aeroseek_Airsim_ROS-main\\\\src\\\\Simulator\")"
+    ]
+  }
+}

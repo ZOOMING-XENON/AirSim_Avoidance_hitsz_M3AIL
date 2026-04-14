@@ -1,0 +1,1507 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using CATKIN_DEVEL_PREFIX: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/noetic
+-- This workspace overlays: /opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Found PY_em: /usr/lib/python3/dist-packages/em.py  
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/build/test_results
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Found Threads: TRUE  
+-- Using Python nosetests: /usr/bin/nosetests3
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 8 packages in topological order:
+-- ~~  - quadrotor_msgs
+-- ~~  - arc_utilities
+-- ~~  - airsim_ros_pkgs
+-- ~~  - sdf_tools
+-- ~~  - gradient_optimizer
+-- ~~  - pointcloud_rebuild
+-- ~~  - uav_utils
+-- ~~  - uav_control
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'quadrotor_msgs'
+-- ==> add_subdirectory(Simulator/quadrotor_msgs)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- quadrotor_msgs: 21 messages, 0 services
+-- +++ processing catkin package: 'arc_utilities'
+-- ==> add_subdirectory(Policy/Aeroseek/third_party/arc_utilities)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0") found components: filesystem 
+-- +++ processing catkin package: 'airsim_ros_pkgs'
+-- ==> add_subdirectory(Simulator/airsim_ros_pkgs)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0")  
+-- Found OpenCV: /usr (found version "4.2.0") 
+-- Checking for module 'eigen3'
+--   Found eigen3, version 3.3.7
+-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- Found Boost: /usr/include (found suitable version "1.71.0", minimum required is "1.55.0") found components: system filesystem date_time iostreams regex 
+-- Checking for module 'flann'
+--   Found flann, version 1.9.1
+-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- Checking for module 'libusb-1.0'
+--   Found libusb-1.0, version 1.0.23
+-- Found USB_10: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+-- Found OpenNI: /usr/lib/libOpenNI.so  
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- Found OpenNI2: /usr/lib/libOpenNI2.so  
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+-- Found libusb-1.0: /usr/include  
+** WARNING ** io features related to libusb-1.0 will be disabled
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- Found Qhull: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so  
+-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- looking for PCL_COMMON
+-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+-- looking for PCL_KDTREE
+-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+-- looking for PCL_OCTREE
+-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+-- looking for PCL_SEARCH
+-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+-- looking for PCL_SAMPLE_CONSENSUS
+-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+-- looking for PCL_FILTERS
+-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+-- looking for PCL_2D
+-- Found PCL_2D: /usr/include/pcl-1.10  
+-- looking for PCL_GEOMETRY
+-- Found PCL_GEOMETRY: /usr/include/pcl-1.10  
+-- looking for PCL_IO
+-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+-- looking for PCL_FEATURES
+-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+-- looking for PCL_ML
+-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+-- looking for PCL_SEGMENTATION
+-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+-- looking for PCL_VISUALIZATION
+-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+-- looking for PCL_SURFACE
+-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+-- looking for PCL_REGISTRATION
+-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+-- looking for PCL_KEYPOINTS
+-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+-- looking for PCL_TRACKING
+-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+-- looking for PCL_RECOGNITION
+-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+-- looking for PCL_STEREO
+-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+-- looking for PCL_APPS
+-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+-- looking for PCL_IN_HAND_SCANNER
+-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.10  
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.10  
+-- looking for PCL_OUTOFCORE
+-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+-- looking for PCL_PEOPLE
+-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;/usr/lib/x86_64-linux-gnu/libboost_system.so;optimized;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so;/usr/lib/x86_64-linux-gnu/libboost_date_time.so;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so;/usr/lib/x86_64-linux-gnu/libboost_regex.so;optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so;/usr/lib/libOpenNI.so;/usr/lib/libOpenNI2.so;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/x86_64-linux-gnu/libfreetype.so;/usr/lib/x86_64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingColor;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/x86_64-linux-gnu/libjpeg.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/x86_64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsContext2D;vtkViewsCore;vtkRenderingContextOpenGL2;vtkRenderingOpenGL2;FLANN::FLANN  
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- airsim_ros_pkgs: 10 messages, 7 services
+-- +++ processing catkin package: 'sdf_tools'
+-- ==> add_subdirectory(Policy/Aeroseek/third_party/sdf_tools)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+CMake Warning at Policy/Aeroseek/third_party/sdf_tools/CMakeLists.txt:13 (find_package):
+  By not providing "Findmoveit_msgs.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "moveit_msgs", but CMake did not find one.
+
+  Could not find a package configuration file provided by "moveit_msgs" with
+  any of the following names:
+
+    moveit_msgsConfig.cmake
+    moveit_msgs-config.cmake
+
+  Add the installation prefix of "moveit_msgs" to CMAKE_PREFIX_PATH or set
+  "moveit_msgs_DIR" to a directory containing one of the above files.  If
+  "moveit_msgs" provides a separate development package or SDK, be sure it
+  has been installed.
+
+
+CMake Warning at Policy/Aeroseek/third_party/sdf_tools/CMakeLists.txt:14 (find_package):
+  By not providing "Findmoveit_core.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "moveit_core", but CMake did not find one.
+
+  Could not find a package configuration file provided by "moveit_core" with
+  any of the following names:
+
+    moveit_coreConfig.cmake
+    moveit_core-config.cmake
+
+  Add the installation prefix of "moveit_core" to CMAKE_PREFIX_PATH or set
+  "moveit_core_DIR" to a directory containing one of the above files.  If
+  "moveit_core" provides a separate development package or SDK, be sure it
+  has been installed.
+
+
+CMake Warning at Policy/Aeroseek/third_party/sdf_tools/CMakeLists.txt:15 (find_package):
+  By not providing "Findmoveit_ros_planning.cmake" in CMAKE_MODULE_PATH this
+  project has asked CMake to find a package configuration file provided by
+  "moveit_ros_planning", but CMake did not find one.
+
+  Could not find a package configuration file provided by
+  "moveit_ros_planning" with any of the following names:
+
+    moveit_ros_planningConfig.cmake
+    moveit_ros_planning-config.cmake
+
+  Add the installation prefix of "moveit_ros_planning" to CMAKE_PREFIX_PATH
+  or set "moveit_ros_planning_DIR" to a directory containing one of the above
+  files.  If "moveit_ros_planning" provides a separate development package or
+  SDK, be sure it has been installed.
+
+
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1") 
+CMake Warning at /opt/ros/noetic/share/cmake_modules/cmake/Modules/FindEigen.cmake:62 (message):
+  The FindEigen.cmake Module in the cmake_modules package is deprecated.
+
+  Please use the FindEigen3.cmake Module provided with Eigen.  Change
+  instances of find_package(Eigen) to find_package(Eigen3).  Check the
+  FindEigen3.cmake Module for the resulting CMake variable names.
+
+Call Stack (most recent call first):
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:152 (find_package)
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:316 (find_eigen)
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:551 (find_external_library)
+  Policy/Aeroseek/third_party/sdf_tools/CMakeLists.txt:16 (find_package)
+
+
+-- Eigen found (include: /usr/include/eigen3)
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+** WARNING ** io features related to libusb-1.0 will be disabled
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- looking for PCL_COMMON
+-- looking for PCL_KDTREE
+-- looking for PCL_OCTREE
+-- looking for PCL_SEARCH
+-- looking for PCL_SAMPLE_CONSENSUS
+-- looking for PCL_FILTERS
+-- looking for PCL_2D
+-- looking for PCL_GEOMETRY
+-- looking for PCL_IO
+-- looking for PCL_FEATURES
+-- looking for PCL_ML
+-- looking for PCL_SEGMENTATION
+-- looking for PCL_VISUALIZATION
+-- looking for PCL_SURFACE
+-- looking for PCL_REGISTRATION
+-- looking for PCL_KEYPOINTS
+-- looking for PCL_TRACKING
+-- looking for PCL_RECOGNITION
+-- looking for PCL_STEREO
+-- looking for PCL_APPS
+-- looking for PCL_IN_HAND_SCANNER
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- looking for PCL_OUTOFCORE
+-- looking for PCL_PEOPLE
+-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;/usr/lib/x86_64-linux-gnu/libboost_system.so;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0;/usr/lib/x86_64-linux-gnu/libboost_date_time.so;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so;/usr/lib/x86_64-linux-gnu/libboost_regex.so;optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so;/usr/lib/libOpenNI.so;/usr/lib/libOpenNI2.so;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/x86_64-linux-gnu/libfreetype.so;/usr/lib/x86_64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingColor;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/x86_64-linux-gnu/libjpeg.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/x86_64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsContext2D;vtkViewsCore;vtkRenderingContextOpenGL2;vtkRenderingOpenGL2;FLANN::FLANN (Required is at least version "1.10") 
+-- sdf_tools: 3 messages, 1 services
+-- MoveIt! not found. Building SDF Tools library without MoveIt! integration.
+-- +++ processing catkin package: 'gradient_optimizer'
+-- ==> add_subdirectory(Policy/Aeroseek/gradient_optimizer)
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+** WARNING ** io features related to libusb-1.0 will be disabled
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- looking for PCL_COMMON
+-- looking for PCL_KDTREE
+-- looking for PCL_OCTREE
+-- looking for PCL_SEARCH
+-- looking for PCL_SAMPLE_CONSENSUS
+-- looking for PCL_FILTERS
+-- looking for PCL_2D
+-- looking for PCL_GEOMETRY
+-- looking for PCL_IO
+-- looking for PCL_FEATURES
+-- looking for PCL_ML
+-- looking for PCL_SEGMENTATION
+-- looking for PCL_VISUALIZATION
+-- looking for PCL_SURFACE
+-- looking for PCL_REGISTRATION
+-- looking for PCL_KEYPOINTS
+-- looking for PCL_TRACKING
+-- looking for PCL_RECOGNITION
+-- looking for PCL_STEREO
+-- looking for PCL_APPS
+-- looking for PCL_IN_HAND_SCANNER
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- looking for PCL_OUTOFCORE
+-- looking for PCL_PEOPLE
+-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;/usr/lib/x86_64-linux-gnu/libboost_system.so;optimized;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so;/usr/lib/x86_64-linux-gnu/libboost_date_time.so;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so;/usr/lib/x86_64-linux-gnu/libboost_regex.so;optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so;/usr/lib/libOpenNI.so;/usr/lib/libOpenNI2.so;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/x86_64-linux-gnu/libfreetype.so;/usr/lib/x86_64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingColor;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/x86_64-linux-gnu/libjpeg.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/x86_64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsContext2D;vtkViewsCore;vtkRenderingContextOpenGL2;vtkRenderingOpenGL2;FLANN::FLANN (Required is at least version "1.10") 
+-- Using system provided PCL.
+/usr/include/pcl-1.10/usr/include/eigen3/usr/include/usr/include/vtk-7.1/usr/include/freetype2/usr/include/x86_64-linux-gnu/usr/include/ni/usr/include/openni2
+-- Getting yaml-cpp...
+-- ** NOTE ** If there's an issue connecting to GitHub, add a proxy to the download link in file cmake/yaml_download.cmake.
+-- Yaml downloaded!
+-- Using local Pybind11 from externals/pkgs/pybind11-src
+-- pybind11 v3.1.0 
+-- Found Python: /usr/bin/python3.8 (found suitable version "3.8.10", minimum required is "3.8") found components: Interpreter Development 
+Using compatibility mode for Python, set PYBIND11_FINDPYTHON to NEW/OLD to silence this message
+-- Performing Test HAS_FLTO_AUTO
+-- Performing Test HAS_FLTO_AUTO - Success
+-- Pybind11 local configuration complete!
+-- Found OpenMP_C: -fopenmp (found version "4.5") 
+-- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+-- Found OpenMP: TRUE (found version "4.5")  
+-- OpenMP found, enabling support
+-- +++ processing catkin package: 'pointcloud_rebuild'
+-- ==> add_subdirectory(Simulator/pointcloud_rebuild)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Installing devel-space wrapper /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/pointcloud_rebuild/scripts/pointcloud_fusion.py to /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/pointcloud_rebuild
+-- +++ processing catkin package: 'uav_utils'
+-- ==> add_subdirectory(Simulator/uav_utils)
+-- +++ processing catkin package: 'uav_control'
+-- ==> add_subdirectory(Simulator/uav_control)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/build
+Scanning dependencies of target geometry_msgs_generate_messages_cpp
+Scanning dependencies of target nav_msgs_generate_messages_cpp
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_SwarmOdometry
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_SwarmInfo
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_PositionCommand
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_SwarmCommand
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_ReplanCheck
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_StatusData
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_Odometry
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_SpatialTemporalTrajectory
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_TrajectoryMatrix
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_Bspline
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_OutputData
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_AuxCommand
+[  0%] Built target geometry_msgs_generate_messages_cpp
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_Serial
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_Gains
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_Corrections
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_PPROutputData
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_Replan
+[  0%] Built target nav_msgs_generate_messages_cpp
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_SO3Command
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_OptimalTimeAllocator
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_ReplanCheck
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_PPROutputData
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Odometry
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_PositionCommand
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Bspline
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Serial
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_OutputData
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_SwarmOdometry
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Gains
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_SpatialTemporalTrajectory
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_PolynomialTrajectory
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_AuxCommand
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Corrections
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_Replan
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_SwarmCommand
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_StatusData
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_TrajectoryMatrix
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_SwarmInfo
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_SO3Command
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_OptimalTimeAllocator
+Scanning dependencies of target rosgraph_msgs_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_py
+Scanning dependencies of target roscpp_generate_messages_eus
+Scanning dependencies of target nav_msgs_generate_messages_eus
+Scanning dependencies of target nav_msgs_generate_messages_nodejs
+Scanning dependencies of target nav_msgs_generate_messages_lisp
+Scanning dependencies of target _quadrotor_msgs_generate_messages_check_deps_TRPYCommand
+Scanning dependencies of target geometry_msgs_generate_messages_py
+Scanning dependencies of target nav_msgs_generate_messages_py
+Scanning dependencies of target roscpp_generate_messages_py
+Scanning dependencies of target geometry_msgs_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_lisp
+Scanning dependencies of target rosgraph_msgs_generate_messages_eus
+Scanning dependencies of target geometry_msgs_generate_messages_lisp
+Scanning dependencies of target roscpp_generate_messages_cpp
+Scanning dependencies of target rosgraph_msgs_generate_messages_lisp
+Scanning dependencies of target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+Scanning dependencies of target roscpp_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_eus
+Scanning dependencies of target rosgraph_msgs_generate_messages_cpp
+Scanning dependencies of target sensor_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target _quadrotor_msgs_generate_messages_check_deps_TRPYCommand
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_py
+Scanning dependencies of target std_msgs_generate_messages_eus
+Scanning dependencies of target roscpp_generate_messages_lisp
+Scanning dependencies of target rosgraph_msgs_generate_messages_py
+Scanning dependencies of target std_msgs_generate_messages_cpp
+Scanning dependencies of target std_msgs_generate_messages_nodejs
+Scanning dependencies of target sensor_msgs_generate_messages_lisp
+Scanning dependencies of target sensor_msgs_generate_messages_eus
+Scanning dependencies of target sensor_msgs_generate_messages_cpp
+Scanning dependencies of target sensor_msgs_generate_messages_nodejs
+Scanning dependencies of target actionlib_msgs_generate_messages_eus
+Scanning dependencies of target actionlib_msgs_generate_messages_cpp
+Scanning dependencies of target actionlib_msgs_generate_messages_py
+Scanning dependencies of target actionlib_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_eus
+Scanning dependencies of target actionlib_msgs_generate_messages_nodejs
+Scanning dependencies of target uuid_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+Scanning dependencies of target uuid_msgs_generate_messages_eus
+Scanning dependencies of target mavros_msgs_generate_messages_py
+[  0%] Built target uuid_msgs_generate_messages_cpp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target uuid_msgs_generate_messages_eus
+Scanning dependencies of target uuid_msgs_generate_messages_nodejs
+[  0%] Built target mavros_msgs_generate_messages_py
+Scanning dependencies of target geographic_msgs_generate_messages_cpp
+Scanning dependencies of target mavros_msgs_generate_messages_nodejs
+Scanning dependencies of target mavros_msgs_generate_messages_lisp
+Scanning dependencies of target mavros_msgs_generate_messages_eus
+Scanning dependencies of target uuid_msgs_generate_messages_lisp
+Scanning dependencies of target std_srvs_generate_messages_cpp
+Scanning dependencies of target tf2_msgs_generate_messages_cpp
+Scanning dependencies of target std_srvs_generate_messages_eus
+Scanning dependencies of target geographic_msgs_generate_messages_eus
+Scanning dependencies of target tf2_msgs_generate_messages_lisp
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_TrajMetric
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_LandGroup
+[  0%] Built target uuid_msgs_generate_messages_nodejs
+[  0%] Built target geographic_msgs_generate_messages_cpp
+[  0%] Built target mavros_msgs_generate_messages_nodejs
+[  0%] Built target mavros_msgs_generate_messages_eus
+[  0%] Built target uuid_msgs_generate_messages_lisp
+[  0%] Built target mavros_msgs_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target geographic_msgs_generate_messages_eus
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_TakeoffGroup
+[  0%] Built target tf2_msgs_generate_messages_lisp
+Scanning dependencies of target geographic_msgs_generate_messages_py
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_Takeoff
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_SetGPSPosition
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_TrajMetric
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_LandGroup
+[  0%] Built target geographic_msgs_generate_messages_py
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_VelCmdGroup
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_Environment
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_GimbalAngleEulerCmd
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_GimbalAngleQuatCmd
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_GPSYaw
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_Altimeter
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_VelCmd
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_SetLocalPosition
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_TakeoffGroup
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_Takeoff
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_CarControls
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_CarState
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_Reset
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_SetGPSPosition
+Scanning dependencies of target geographic_msgs_generate_messages_nodejs
+Scanning dependencies of target _airsim_ros_pkgs_generate_messages_check_deps_Land
+Scanning dependencies of target std_srvs_generate_messages_lisp
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_VelCmdGroup
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_GimbalAngleEulerCmd
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_Altimeter
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_Environment
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_GimbalAngleQuatCmd
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_GPSYaw
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_VelCmd
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_SetLocalPosition
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_CarControls
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_CarState
+Scanning dependencies of target actionlib_generate_messages_lisp
+Scanning dependencies of target tf2_msgs_generate_messages_py
+[  0%] Built target geographic_msgs_generate_messages_nodejs
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_Reset
+[  0%] Built target std_srvs_generate_messages_lisp
+Scanning dependencies of target mavros_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_lisp
+Scanning dependencies of target actionlib_generate_messages_py
+Scanning dependencies of target actionlib_generate_messages_nodejs
+[  0%] Built target _airsim_ros_pkgs_generate_messages_check_deps_Land
+Scanning dependencies of target uuid_msgs_generate_messages_py
+Scanning dependencies of target actionlib_generate_messages_eus
+Scanning dependencies of target tf2_msgs_generate_messages_eus
+Scanning dependencies of target std_srvs_generate_messages_py
+Scanning dependencies of target tf2_msgs_generate_messages_nodejs
+Scanning dependencies of target geographic_msgs_generate_messages_lisp
+[  0%] Built target mavros_msgs_generate_messages_cpp
+Scanning dependencies of target std_srvs_generate_messages_nodejs
+Scanning dependencies of target actionlib_generate_messages_cpp
+[  0%] Built target uuid_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_eus
+Scanning dependencies of target _sdf_tools_generate_messages_check_deps_ComputeSDF
+[  0%] Built target std_srvs_generate_messages_py
+Scanning dependencies of target _sdf_tools_generate_messages_check_deps_TaggedObjectCollisionMap
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target geographic_msgs_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_cpp
+Scanning dependencies of target _sdf_tools_generate_messages_check_deps_SDF
+Scanning dependencies of target _sdf_tools_generate_messages_check_deps_CollisionMap
+Scanning dependencies of target visualization_msgs_generate_messages_cpp
+Scanning dependencies of target visualization_msgs_generate_messages_eus
+[  0%] Built target _sdf_tools_generate_messages_check_deps_ComputeSDF
+Scanning dependencies of target visualization_msgs_generate_messages_lisp
+[  0%] Built target visualization_msgs_generate_messages_cpp
+[  0%] Built target _sdf_tools_generate_messages_check_deps_TaggedObjectCollisionMap
+Scanning dependencies of target visualization_msgs_generate_messages_py
+Scanning dependencies of target visualization_msgs_generate_messages_nodejs
+Scanning dependencies of target quadrotor_msgs_generate_messages_lisp
+Scanning dependencies of target quadrotor_msgs_generate_messages_cpp
+[  0%] Built target visualization_msgs_generate_messages_eus
+[  0%] Built target _sdf_tools_generate_messages_check_deps_CollisionMap
+Scanning dependencies of target quadrotor_msgs_generate_messages_nodejs
+[  0%] Built target _sdf_tools_generate_messages_check_deps_SDF
+Scanning dependencies of target quadrotor_msgs_generate_messages_eus
+Scanning dependencies of target quadrotor_msgs_generate_messages_py
+[  0%] Built target visualization_msgs_generate_messages_lisp
+[  0%] Built target visualization_msgs_generate_messages_py
+[  0%] Built target visualization_msgs_generate_messages_nodejs
+[  1%] Generating C++ code from quadrotor_msgs/AuxCommand.msg
+[  1%] Generating Lisp code from quadrotor_msgs/AuxCommand.msg
+Scanning dependencies of target airsim_ros_pkgs_generate_messages_nodejs
+[  1%] Generating EusLisp code from quadrotor_msgs/AuxCommand.msg
+[  1%] Generating Javascript code from quadrotor_msgs/AuxCommand.msg
+Scanning dependencies of target airsim_ros_pkgs_generate_messages_cpp
+Scanning dependencies of target airsim_ros_pkgs_generate_messages_py
+[  1%] Generating Python from MSG quadrotor_msgs/AuxCommand
+Scanning dependencies of target airsim_ros_pkgs_generate_messages_eus
+Scanning dependencies of target airsim_ros_pkgs_generate_messages_lisp
+Scanning dependencies of target sdf_tools_generate_messages_cpp
+Scanning dependencies of target sdf_tools_generate_messages_lisp
+Scanning dependencies of target sdf_tools_generate_messages_py
+Scanning dependencies of target sdf_tools_generate_messages_nodejs
+[  1%] Generating Javascript code from airsim_ros_pkgs/TrajMetric.msg
+[  1%] Generating C++ code from airsim_ros_pkgs/TrajMetric.msg
+[  2%] Generating Python from MSG airsim_ros_pkgs/TrajMetric
+[  4%] Generating EusLisp code from airsim_ros_pkgs/TrajMetric.msg
+[  4%] Generating C++ code from sdf_tools/SDF.msg
+[  4%] Generating Python from MSG sdf_tools/SDF
+[  4%] Generating Lisp code from sdf_tools/SDF.msg
+[  4%] Generating Lisp code from airsim_ros_pkgs/TrajMetric.msg
+[  4%] Generating C++ code from quadrotor_msgs/Corrections.msg
+[  4%] Generating Javascript code from sdf_tools/SDF.msg
+[  4%] Generating C++ code from airsim_ros_pkgs/GimbalAngleEulerCmd.msg
+[  6%] Generating C++ code from quadrotor_msgs/Gains.msg
+[  6%] Generating C++ code from sdf_tools/CollisionMap.msg
+[  7%] Generating Lisp code from quadrotor_msgs/Corrections.msg
+[  7%] Generating Lisp code from sdf_tools/CollisionMap.msg
+[  7%] Generating Javascript code from quadrotor_msgs/Corrections.msg
+[  7%] Generating Javascript code from airsim_ros_pkgs/GimbalAngleEulerCmd.msg
+[  7%] Generating Javascript code from sdf_tools/CollisionMap.msg
+[  7%] Generating Python from MSG sdf_tools/CollisionMap
+[  7%] Generating Python from MSG airsim_ros_pkgs/GimbalAngleEulerCmd
+[  7%] Generating EusLisp code from quadrotor_msgs/Corrections.msg
+[  7%] Generating Python from MSG quadrotor_msgs/Corrections
+[  8%] Generating EusLisp code from airsim_ros_pkgs/GimbalAngleEulerCmd.msg
+[  8%] Generating C++ code from airsim_ros_pkgs/GimbalAngleQuatCmd.msg
+[  8%] Generating Lisp code from airsim_ros_pkgs/GimbalAngleEulerCmd.msg
+[  8%] Generating C++ code from quadrotor_msgs/OutputData.msg
+[  8%] Generating C++ code from sdf_tools/TaggedObjectCollisionMap.msg
+[  8%] Generating Lisp code from sdf_tools/TaggedObjectCollisionMap.msg
+[  8%] Generating C++ code from airsim_ros_pkgs/GPSYaw.msg
+[  8%] Generating Javascript code from sdf_tools/TaggedObjectCollisionMap.msg
+[  8%] Generating C++ code from sdf_tools/ComputeSDF.srv
+[  8%] Generating C++ code from quadrotor_msgs/PositionCommand.msg
+[ 10%] Generating Python from MSG airsim_ros_pkgs/GimbalAngleQuatCmd
+[ 10%] Generating Python from MSG quadrotor_msgs/Gains
+[ 10%] Generating Javascript code from airsim_ros_pkgs/GimbalAngleQuatCmd.msg
+[ 10%] Generating Python from MSG sdf_tools/TaggedObjectCollisionMap
+[ 10%] Generating EusLisp code from airsim_ros_pkgs/GimbalAngleQuatCmd.msg
+[ 10%] Generating Javascript code from quadrotor_msgs/Gains.msg
+[ 10%] Generating Lisp code from quadrotor_msgs/Gains.msg
+[ 10%] Generating Lisp code from airsim_ros_pkgs/GimbalAngleQuatCmd.msg
+[ 10%] Generating C++ code from airsim_ros_pkgs/VelCmd.msg
+[ 11%] Generating Lisp code from sdf_tools/ComputeSDF.srv
+[ 11%] Generating C++ code from quadrotor_msgs/PPROutputData.msg
+[ 12%] Generating EusLisp code from quadrotor_msgs/Gains.msg
+[ 12%] Generating Javascript code from sdf_tools/ComputeSDF.srv
+[ 13%] Generating Python code from SRV sdf_tools/ComputeSDF
+[ 13%] Built target sdf_tools_generate_messages_cpp
+[ 13%] Generating Python from MSG quadrotor_msgs/OutputData
+[ 13%] Generating Python from MSG airsim_ros_pkgs/GPSYaw
+[ 15%] Generating C++ code from airsim_ros_pkgs/VelCmdGroup.msg
+[ 15%] Generating Javascript code from airsim_ros_pkgs/GPSYaw.msg
+[ 15%] Generating EusLisp code from airsim_ros_pkgs/GPSYaw.msg
+[ 16%] Generating Lisp code from airsim_ros_pkgs/GPSYaw.msg
+[ 16%] Generating C++ code from quadrotor_msgs/Serial.msg
+[ 16%] Built target sdf_tools_generate_messages_lisp
+[ 16%] Generating Lisp code from quadrotor_msgs/OutputData.msg
+[ 16%] Generating Javascript code from quadrotor_msgs/OutputData.msg
+[ 16%] Generating C++ code from quadrotor_msgs/SO3Command.msg
+[ 16%] Generating C++ code from airsim_ros_pkgs/CarControls.msg
+Scanning dependencies of target sdf_tools_generate_messages_eus
+[ 17%] Generating Python from MSG airsim_ros_pkgs/VelCmd
+[ 17%] Built target sdf_tools_generate_messages_nodejs
+[ 17%] Generating Python from MSG quadrotor_msgs/PositionCommand
+[ 17%] Generating Python from MSG quadrotor_msgs/PPROutputData
+[ 17%] Generating EusLisp code from airsim_ros_pkgs/VelCmd.msg
+[ 17%] Generating Python msg __init__.py for sdf_tools
+[ 17%] Generating C++ code from quadrotor_msgs/StatusData.msg
+[ 18%] Generating Javascript code from airsim_ros_pkgs/VelCmd.msg
+[ 18%] Generating Lisp code from airsim_ros_pkgs/VelCmd.msg
+[ 19%] Generating EusLisp code from sdf_tools/SDF.msg
+Scanning dependencies of target sdf_tools_gencpp
+[ 19%] Generating C++ code from airsim_ros_pkgs/CarState.msg
+[ 20%] Generating EusLisp code from quadrotor_msgs/OutputData.msg
+[ 20%] Built target sdf_tools_gencpp
+[ 21%] Generating EusLisp code from quadrotor_msgs/PositionCommand.msg
+[ 21%] Generating C++ code from quadrotor_msgs/TRPYCommand.msg
+[ 21%] Generating Python from MSG airsim_ros_pkgs/VelCmdGroup
+[ 22%] Generating Javascript code from quadrotor_msgs/PositionCommand.msg
+[ 22%] Generating Lisp code from quadrotor_msgs/PositionCommand.msg
+[ 22%] Generating Python from MSG airsim_ros_pkgs/CarControls
+[ 23%] Generating Python srv __init__.py for sdf_tools
+[ 23%] Generating Python from MSG quadrotor_msgs/Serial
+[ 23%] Generating C++ code from airsim_ros_pkgs/Altimeter.msg
+[ 23%] Generating EusLisp code from airsim_ros_pkgs/VelCmdGroup.msg
+[ 23%] Generating EusLisp code from sdf_tools/CollisionMap.msg
+[ 23%] Generating Javascript code from airsim_ros_pkgs/VelCmdGroup.msg
+[ 23%] Generating Lisp code from airsim_ros_pkgs/VelCmdGroup.msg
+[ 23%] Generating C++ code from quadrotor_msgs/Odometry.msg
+[ 25%] Generating C++ code from airsim_ros_pkgs/Environment.msg
+Scanning dependencies of target arc_utilities
+[ 25%] Generating C++ code from airsim_ros_pkgs/SetGPSPosition.srv
+[ 26%] Generating Python from MSG airsim_ros_pkgs/CarState
+[ 26%] Generating Python from MSG quadrotor_msgs/SO3Command
+[ 26%] Generating Python from MSG airsim_ros_pkgs/Altimeter
+[ 26%] Generating EusLisp code from quadrotor_msgs/PPROutputData.msg
+[ 26%] Built target sdf_tools_generate_messages_py
+[ 26%] Generating EusLisp code from airsim_ros_pkgs/CarControls.msg
+[ 26%] Generating EusLisp code from sdf_tools/TaggedObjectCollisionMap.msg
+[ 26%] Generating EusLisp code from quadrotor_msgs/Serial.msg
+[ 28%] Generating Javascript code from quadrotor_msgs/PPROutputData.msg
+[ 28%] Generating Javascript code from airsim_ros_pkgs/CarControls.msg
+[ 28%] Generating Lisp code from airsim_ros_pkgs/CarControls.msg
+[ 28%] Generating C++ code from quadrotor_msgs/PolynomialTrajectory.msg
+[ 28%] Generating Lisp code from quadrotor_msgs/PPROutputData.msg
+[ 28%] Generating Javascript code from airsim_ros_pkgs/CarState.msg
+[ 28%] Generating C++ code from airsim_ros_pkgs/Takeoff.srv
+[ 28%] Building CXX object Policy/Aeroseek/third_party/arc_utilities/CMakeFiles/arc_utilities.dir/src/arc_utilities/zlib_helpers.cpp.o
+[ 28%] Generating C++ code from quadrotor_msgs/OptimalTimeAllocator.msg
+[ 28%] Building CXX object Policy/Aeroseek/third_party/arc_utilities/CMakeFiles/arc_utilities.dir/src/arc_utilities/base64_helpers.cpp.o
+[ 28%] Generating Python from MSG airsim_ros_pkgs/Environment
+[ 28%] Generating Python from MSG quadrotor_msgs/StatusData
+[ 28%] Generating EusLisp code from sdf_tools/ComputeSDF.srv
+[ 29%] Generating EusLisp code from airsim_ros_pkgs/CarState.msg
+[ 29%] Generating Lisp code from airsim_ros_pkgs/CarState.msg
+[ 29%] Generating EusLisp code from airsim_ros_pkgs/Altimeter.msg
+[ 30%] Generating EusLisp code from airsim_ros_pkgs/Environment.msg
+[ 30%] Generating EusLisp code from quadrotor_msgs/SO3Command.msg
+[ 30%] Generating Javascript code from quadrotor_msgs/Serial.msg
+[ 30%] Generating Javascript code from airsim_ros_pkgs/Altimeter.msg
+[ 31%] Generating C++ code from quadrotor_msgs/TrajectoryMatrix.msg
+[ 31%] Generating C++ code from airsim_ros_pkgs/TakeoffGroup.srv
+[ 32%] Generating EusLisp manifest code for sdf_tools
+[ 32%] Generating Lisp code from quadrotor_msgs/Serial.msg
+[ 32%] Generating Python code from SRV airsim_ros_pkgs/SetGPSPosition
+[ 32%] Generating Python from MSG quadrotor_msgs/TRPYCommand
+[ 33%] Generating Python from MSG quadrotor_msgs/Odometry
+[ 33%] Generating EusLisp code from airsim_ros_pkgs/SetGPSPosition.srv
+[ 33%] Generating Python from MSG quadrotor_msgs/PolynomialTrajectory
+[ 33%] Generating C++ code from quadrotor_msgs/ReplanCheck.msg
+[ 34%] Generating Lisp code from airsim_ros_pkgs/Altimeter.msg
+[ 36%] Generating Javascript code from airsim_ros_pkgs/Environment.msg
+[ 36%] Generating C++ code from airsim_ros_pkgs/Land.srv
+[ 36%] Generating EusLisp code from quadrotor_msgs/StatusData.msg
+[ 36%] Generating C++ code from quadrotor_msgs/SpatialTemporalTrajectory.msg
+[ 37%] Generating Javascript code from quadrotor_msgs/SO3Command.msg
+[ 37%] Generating Python code from SRV airsim_ros_pkgs/Takeoff
+[ 37%] Generating C++ code from quadrotor_msgs/Bspline.msg
+[ 37%] Generating C++ code from airsim_ros_pkgs/LandGroup.srv
+[ 37%] Generating Python from MSG quadrotor_msgs/OptimalTimeAllocator
+[ 38%] Generating EusLisp code from airsim_ros_pkgs/Takeoff.srv
+[ 39%] Generating Lisp code from airsim_ros_pkgs/Environment.msg
+[ 39%] Generating EusLisp code from quadrotor_msgs/TRPYCommand.msg
+[ 39%] Generating EusLisp code from airsim_ros_pkgs/TakeoffGroup.srv
+[ 39%] Generating Lisp code from quadrotor_msgs/SO3Command.msg
+[ 40%] Generating C++ code from quadrotor_msgs/SwarmCommand.msg
+[ 40%] Generating Javascript code from airsim_ros_pkgs/SetGPSPosition.srv
+[ 40%] Generating Python code from SRV airsim_ros_pkgs/TakeoffGroup
+[ 40%] Generating C++ code from airsim_ros_pkgs/Reset.srv
+[ 40%] Generating Python from MSG quadrotor_msgs/TrajectoryMatrix
+[ 41%] Generating Python from MSG quadrotor_msgs/ReplanCheck
+[ 41%] Generating C++ code from airsim_ros_pkgs/SetLocalPosition.srv
+[ 41%] Generating EusLisp code from airsim_ros_pkgs/Land.srv
+[ 41%] Generating C++ code from quadrotor_msgs/Replan.msg
+[ 41%] Generating Javascript code from quadrotor_msgs/StatusData.msg
+[ 41%] Generating Javascript code from airsim_ros_pkgs/Takeoff.srv
+[ 41%] Generating Lisp code from airsim_ros_pkgs/SetGPSPosition.srv
+[ 41%] Generating Javascript code from airsim_ros_pkgs/TakeoffGroup.srv
+[ 42%] Generating Python code from SRV airsim_ros_pkgs/Land
+[ 42%] Generating EusLisp code from quadrotor_msgs/Odometry.msg
+[ 42%] Generating Lisp code from airsim_ros_pkgs/Takeoff.srv
+[ 42%] Generating C++ code from quadrotor_msgs/SwarmOdometry.msg
+[ 42%] Generating Lisp code from quadrotor_msgs/StatusData.msg
+[ 42%] Generating Python from MSG quadrotor_msgs/SpatialTemporalTrajectory
+[ 42%] Generating EusLisp code from airsim_ros_pkgs/LandGroup.srv
+[ 42%] Built target airsim_ros_pkgs_generate_messages_cpp
+[ 42%] Generating Lisp code from quadrotor_msgs/TRPYCommand.msg
+[ 42%] Generating Lisp code from quadrotor_msgs/Odometry.msg
+[ 42%] Generating Python from MSG quadrotor_msgs/Bspline
+[ 43%] Generating Javascript code from airsim_ros_pkgs/Land.srv
+[ 44%] Generating C++ code from quadrotor_msgs/SwarmInfo.msg
+[ 44%] Generating Lisp code from airsim_ros_pkgs/TakeoffGroup.srv
+[ 44%] Generating Python code from SRV airsim_ros_pkgs/LandGroup
+[ 45%] Building CXX object Policy/Aeroseek/third_party/arc_utilities/CMakeFiles/arc_utilities.dir/src/timing.cpp.o
+[ 45%] Generating EusLisp code from quadrotor_msgs/PolynomialTrajectory.msg
+[ 46%] Generating EusLisp code from airsim_ros_pkgs/Reset.srv
+[ 47%] Generating Javascript code from quadrotor_msgs/TRPYCommand.msg
+[ 48%] Building CXX object Policy/Aeroseek/third_party/arc_utilities/CMakeFiles/arc_utilities.dir/src/arc_utilities/first_order_deformation.cpp.o
+[ 48%] Generating Javascript code from quadrotor_msgs/Odometry.msg
+[ 48%] Generating Javascript code from quadrotor_msgs/PolynomialTrajectory.msg
+[ 48%] Linking CXX shared library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libyaml-cppd.so
+[ 48%] Generating Python from MSG quadrotor_msgs/SwarmCommand
+[ 48%] Generating Javascript code from airsim_ros_pkgs/LandGroup.srv
+[ 50%] Generating Javascript code from airsim_ros_pkgs/Reset.srv
+[ 50%] Generating Lisp code from quadrotor_msgs/PolynomialTrajectory.msg
+[ 50%] Generating Lisp code from airsim_ros_pkgs/Land.srv
+[ 51%] Generating Python code from SRV airsim_ros_pkgs/Reset
+[ 51%] Generating EusLisp code from airsim_ros_pkgs/SetLocalPosition.srv
+[ 51%] Built target quadrotor_msgs_generate_messages_cpp
+[ 51%] Generating Python code from SRV airsim_ros_pkgs/SetLocalPosition
+[ 51%] Generating Lisp code from airsim_ros_pkgs/LandGroup.srv
+[ 53%] Generating EusLisp code from quadrotor_msgs/OptimalTimeAllocator.msg
+[ 53%] Generating Javascript code from quadrotor_msgs/OptimalTimeAllocator.msg
+[ 53%] Generating Python from MSG quadrotor_msgs/Replan
+[ 53%] Generating Javascript code from airsim_ros_pkgs/SetLocalPosition.srv
+[ 53%] Generating EusLisp code from quadrotor_msgs/TrajectoryMatrix.msg
+[ 53%] Generating Lisp code from quadrotor_msgs/OptimalTimeAllocator.msg
+[ 53%] Generating Javascript code from quadrotor_msgs/TrajectoryMatrix.msg
+[ 53%] Generating EusLisp manifest code for airsim_ros_pkgs
+[ 53%] Generating Lisp code from quadrotor_msgs/TrajectoryMatrix.msg
+[ 53%] Generating Python from MSG quadrotor_msgs/SwarmOdometry
+[ 53%] Generating Javascript code from quadrotor_msgs/ReplanCheck.msg
+[ 54%] Generating Lisp code from airsim_ros_pkgs/Reset.srv
+[ 54%] Generating Lisp code from quadrotor_msgs/ReplanCheck.msg
+[ 54%] Generating Python msg __init__.py for airsim_ros_pkgs
+[ 54%] Generating Python srv __init__.py for airsim_ros_pkgs
+[ 55%] Built target airsim_ros_pkgs_generate_messages_nodejs
+[ 55%] Generating Python from MSG quadrotor_msgs/SwarmInfo
+[ 55%] Generating EusLisp code from quadrotor_msgs/ReplanCheck.msg
+[ 55%] Generating Lisp code from airsim_ros_pkgs/SetLocalPosition.srv
+[ 56%] Generating Lisp code from quadrotor_msgs/SpatialTemporalTrajectory.msg
+[ 56%] Generating EusLisp code from quadrotor_msgs/SpatialTemporalTrajectory.msg
+[ 56%] Generating EusLisp code from quadrotor_msgs/Bspline.msg
+[ 56%] Generating Lisp code from quadrotor_msgs/Bspline.msg
+[ 56%] Generating Javascript code from quadrotor_msgs/SpatialTemporalTrajectory.msg
+[ 56%] Built target airsim_ros_pkgs_generate_messages_py
+[ 57%] Generating Javascript code from quadrotor_msgs/Bspline.msg
+[ 57%] Generating Javascript code from quadrotor_msgs/SwarmCommand.msg
+[ 58%] Generating Javascript code from quadrotor_msgs/Replan.msg
+[ 58%] Built target airsim_ros_pkgs_generate_messages_lisp
+[ 58%] Generating Python msg __init__.py for quadrotor_msgs
+[ 58%] Generating Javascript code from quadrotor_msgs/SwarmOdometry.msg
+[ 58%] Generating Lisp code from quadrotor_msgs/SwarmCommand.msg
+[ 58%] Generating EusLisp code from quadrotor_msgs/SwarmCommand.msg
+[ 59%] Generating EusLisp code from quadrotor_msgs/Replan.msg
+[ 59%] Generating EusLisp code from quadrotor_msgs/SwarmOdometry.msg
+[ 59%] Generating EusLisp code from quadrotor_msgs/SwarmInfo.msg
+[ 59%] Built target quadrotor_msgs_generate_messages_py
+[ 59%] Generating EusLisp manifest code for quadrotor_msgs
+[ 60%] Generating Javascript code from quadrotor_msgs/SwarmInfo.msg
+[ 61%] Generating Lisp code from quadrotor_msgs/SwarmOdometry.msg
+[ 61%] Generating Lisp code from quadrotor_msgs/Replan.msg
+[ 61%] Generating Lisp code from quadrotor_msgs/SwarmInfo.msg
+Scanning dependencies of target encode_msgs
+[ 61%] Building CXX object Simulator/quadrotor_msgs/CMakeFiles/encode_msgs.dir/src/encode_msgs.cpp.o
+[ 61%] Built target quadrotor_msgs_generate_messages_nodejs
+[ 61%] Built target quadrotor_msgs_generate_messages_lisp
+[ 61%] Linking CXX shared library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libarc_utilities.so
+Scanning dependencies of target decode_msgs
+[ 61%] Building CXX object Simulator/quadrotor_msgs/CMakeFiles/decode_msgs.dir/src/decode_msgs.cpp.o
+[ 61%] Built target arc_utilities
+Scanning dependencies of target test_hierarchical_clustering
+[ 61%] Building CXX object Policy/Aeroseek/third_party/arc_utilities/CMakeFiles/test_hierarchical_clustering.dir/src/test_hierarchical_clustering.cpp.o
+Scanning dependencies of target test_arc_utilities
+[ 62%] Building CXX object Policy/Aeroseek/third_party/arc_utilities/CMakeFiles/test_arc_utilities.dir/src/test_arc_utilities.cpp.o
+[ 62%] Linking CXX shared library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libencode_msgs.so
+Scanning dependencies of target airsim_map_node
+Scanning dependencies of target real_map_node
+[ 62%] Built target encode_msgs
+Scanning dependencies of target MavLinkCom
+[ 62%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/common_utils/FileSystem.cpp.o
+[ 63%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/common_utils/ThreadUtils.cpp.o
+[ 63%] Building CXX object Simulator/airsim_ros_pkgs/CMakeFiles/airsim_map_node.dir/src/airsim_map_node.cpp.o
+[ 63%] Building CXX object Simulator/airsim_ros_pkgs/CMakeFiles/real_map_node.dir/src/real_map_node.cpp.o
+[ 63%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/AdHocConnection.cpp.o
+[ 63%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkConnection.cpp.o
+[ 63%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkFtpClient.cpp.o
+[ 64%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkLog.cpp.o
+[ 64%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkMessageBase.cpp.o
+[ 64%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkMessages.cpp.o
+[ 65%] Linking CXX shared library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libdecode_msgs.so
+[ 65%] Built target decode_msgs
+[ 65%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkNode.cpp.o
+[ 66%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkTcpServer.cpp.o
+Scanning dependencies of target airsim_traj_metric
+[ 66%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkVehicle.cpp.o
+[ 66%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/MavLinkVideoStream.cpp.o
+Scanning dependencies of target sdf_tools
+[ 66%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/Semaphore.cpp.o
+[ 67%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/UdpSocket.cpp.o
+[ 67%] Building CXX object Policy/Aeroseek/third_party/sdf_tools/CMakeFiles/sdf_tools.dir/src/sdf_tools/collision_map.cpp.o
+[ 67%] Building CXX object Policy/Aeroseek/third_party/sdf_tools/CMakeFiles/sdf_tools.dir/src/sdf_tools/tagged_object_collision_map.cpp.o
+[ 68%] Building CXX object Policy/Aeroseek/third_party/sdf_tools/CMakeFiles/sdf_tools.dir/src/sdf_tools/dynamic_spatial_hashed_collision_map.cpp.o
+[ 68%] Building CXX object Policy/Aeroseek/third_party/sdf_tools/CMakeFiles/sdf_tools.dir/src/sdf_tools/sdf.cpp.o
+[ 68%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/AdHocConnectionImpl.cpp.o
+[ 68%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/MavLinkConnectionImpl.cpp.o
+[ 68%] Building CXX object Simulator/airsim_ros_pkgs/CMakeFiles/airsim_traj_metric.dir/src/airsim_traj_metric.cpp.o
+[ 69%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/MavLinkFtpClientImpl.cpp.o
+[ 69%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/MavLinkNodeImpl.cpp.o
+[ 69%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/MavLinkTcpServerImpl.cpp.o
+[ 69%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/MavLinkVehicleImpl.cpp.o
+[ 70%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/MavLinkVideoStreamImpl.cpp.o
+[ 70%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/UdpSocketImpl.cpp.o
+[ 80%] Built target yaml-cpp
+In file included from /usr/include/string.h:495,
+                 from /usr/include/c++/9/cstring:42,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/MavLinkCom/common_utils/Utils.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/src/impl/MavLinkFtpClientImpl.cpp:6:
+In function ‘char* strncpy(char*, const char*, size_t)’,
+    inlined from ‘void setPayloadFilename(FtpPayload*, const char*)’ at /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/src/impl/MavLinkFtpClientImpl.cpp:43:12:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:106:34: warning: ‘char* __builtin___strncpy_chk(char*, const char*, long unsigned int, long unsigned int)’ specified bound depends on the length of the source argument [-Wstringop-overflow=]
+  106 |   return __builtin___strncpy_chk (__dest, __src, __len, __bos (__dest));
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/src/impl/MavLinkFtpClientImpl.cpp: In function ‘void setPayloadFilename(FtpPayload*, const char*)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/src/impl/MavLinkFtpClientImpl.cpp:39:24: note: length computed here
+   39 |     size_t len = strlen(filename);
+      |                  ~~~~~~^~~~~~~~~~
+[ 80%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/serial_com/SerialPort.cpp.o
+[ 80%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/serial_com/TcpClientPort.cpp.o
+[ 81%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/serial_com/UdpClientPort.cpp.o
+[ 81%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/serial_com/SocketInit.cpp.o
+[ 81%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/serial_com/wifi.cpp.o
+[ 81%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/CMakeFiles/MavLinkCom.dir/__/__/MavLinkCom/src/impl/linux/MavLinkFindSerialPorts.cpp.o
+Scanning dependencies of target control_test
+[ 81%] Building CXX object Simulator/uav_control/CMakeFiles/control_test.dir/src/control_test.cpp.o
+[ 82%] Linking CXX static library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libMavLinkCom.a
+[ 82%] Built target sdf_tools_generate_messages_eus
+Scanning dependencies of target sdf_tools_generate_messages
+[ 82%] Built target sdf_tools_generate_messages
+[ 82%] Built target airsim_ros_pkgs_generate_messages_eus
+Scanning dependencies of target airsim_ros_pkgs_generate_messages
+[ 82%] Built target airsim_ros_pkgs_generate_messages
+[ 82%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/arc_utilities/test_hierarchical_clustering
+[ 82%] Built target test_hierarchical_clustering
+Scanning dependencies of target control_node
+[ 82%] Building CXX object Simulator/uav_control/CMakeFiles/control_node.dir/src/control_node.cpp.o
+[ 82%] Building CXX object Simulator/uav_control/CMakeFiles/control_node.dir/src/control_params.cpp.o
+[ 83%] Building CXX object Simulator/uav_control/CMakeFiles/control_node.dir/src/control_input.cpp.o
+[ 83%] Building CXX object Simulator/uav_control/CMakeFiles/control_node.dir/src/control_fsm.cpp.o
+[ 83%] Building CXX object Simulator/uav_control/CMakeFiles/control_node.dir/src/controller.cpp.o
+[ 83%] Built target MavLinkCom
+[ 83%] Built target quadrotor_msgs_generate_messages_eus
+Scanning dependencies of target quadrotor_msgs_generate_messages
+[ 83%] Built target quadrotor_msgs_generate_messages
+Scanning dependencies of target MavLinkTest
+[ 83%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/MavLinkTest/CMakeFiles/MavLinkTest.dir/__/__/__/MavLinkCom/MavLinkTest/Commands.cpp.o
+[ 83%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/MavLinkTest/CMakeFiles/MavLinkTest.dir/__/__/__/MavLinkCom/MavLinkTest/UnitTests.cpp.o
+[ 84%] Building CXX object Simulator/airsim_ros_pkgs/MavLinkCom/MavLinkTest/CMakeFiles/MavLinkTest.dir/__/__/__/MavLinkCom/MavLinkTest/main.cpp.o
+[ 84%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/arc_utilities/test_arc_utilities
+[ 84%] Built target test_arc_utilities
+[ 84%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/uav_control/control_test
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/Commands.cpp: In static member function ‘static void DumpLogCommandsCommand::processLogCommands(mavlinkcom::MavLinkFileLog&, const string&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/Commands.cpp:429:111: warning: ‘z_start’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  429 |                     pos_log_file << pos_msg.x - x_start << "\t" << pos_msg.y - y_start << "\t" << pos_msg.z - z_start << std::endl;
+      |                                                                                                               ^~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/Commands.cpp:429:80: warning: ‘y_start’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  429 |                     pos_log_file << pos_msg.x - x_start << "\t" << pos_msg.y - y_start << "\t" << pos_msg.z - z_start << std::endl;
+      |                                                                                ^~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/Commands.cpp:422:17: warning: ‘x_start’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  422 |                 if (std::isnan(x_start)) {
+      |                 ^~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/Commands.cpp:428:53: warning: ‘command_start_timestamp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  428 |                     pos_log_file << log_timestamp - command_start_timestamp << "\t" << heading << "\t";
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~
+[ 84%] Built target control_test
+In file included from /usr/include/string.h:495,
+                 from /usr/include/c++/9/cstring:42,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/MavLinkCom/common_utils/Utils.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/main.cpp:6:
+In function ‘char* strncpy(char*, const char*, size_t)’,
+    inlined from ‘int console(std::stringstream&)’ at /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/MavLinkCom/MavLinkTest/main.cpp:1454:28:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:106:34: warning: ‘char* __builtin_strncpy(char*, const char*, long unsigned int)’ specified bound 50 equals destination size [-Wstringop-truncation]
+  106 |   return __builtin___strncpy_chk (__dest, __src, __len, __bos (__dest));
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 85%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/airsim_ros_pkgs/airsim_traj_metric
+[ 85%] Linking CXX executable ../../../../output/bin/MavLinkTest
+[ 86%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/uav_control/control_node
+[ 86%] Built target airsim_traj_metric
+[ 86%] Built target MavLinkTest
+[ 86%] Built target control_node
+Scanning dependencies of target rpc
+[ 86%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/airsim_ros_pkgs/airsim_map_node
+[ 86%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/airsim_ros_pkgs/real_map_node
+[ 86%] Built target real_map_node
+[ 86%] Built target airsim_map_node
+[ 86%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/dispatcher.cc.o
+[ 86%] Linking CXX shared library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Policy/Aeroseek/third_party/sdf_tools/lib/libsdf_tools.so
+[ 87%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/server.cc.o
+[ 87%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/client.cc.o
+[ 87%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/this_handler.cc.o
+[ 87%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/this_session.cc.o
+[ 88%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/this_server.cc.o
+[ 88%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/rpc_error.cc.o
+[ 88%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/detail/server_session.cc.o
+[ 89%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/detail/response.cc.o
+[ 89%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/detail/client_error.cc.o
+[ 89%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/lib/rpc/nonstd/optional.cc.o
+[ 89%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/dependencies/src/format.cc.o
+[ 90%] Building CXX object Simulator/airsim_ros_pkgs/rpclib_wrapper/rpclib/CMakeFiles/rpc.dir/dependencies/src/posix.cc.o
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/this_handler.h:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/this_handler.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/this_handler.h:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/this_handler.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/detail/response.h:8,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/detail/response.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/detail/response.h:8,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/detail/response.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/dispatcher.h:12,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/dispatcher.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/dispatcher.h:12,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/dispatcher.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/rpc_error.h:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/rpc_error.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/rpc_error.h:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/rpc_error.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+[ 90%] Built target sdf_tools
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/server.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/server.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/client.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/client.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/detail/server_session.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/detail/server_session.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/detail/server_session.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/lib/rpc/detail/server_session.cc:1:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+[ 90%] Linking CXX shared library ../../../../output/lib/librpc.so
+[ 90%] Built target rpc
+Scanning dependencies of target gradient_optimizer_node
+[ 90%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/gradient_optimizer_node.dir/src/main.cpp.o
+[ 91%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/gradient_optimizer_node.dir/src/gradient_optimizer.cpp.o
+[ 91%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/gradient_optimizer_node.dir/src/traj_generator.cpp.o
+[ 91%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/gradient_optimizer_node.dir/src/traj_optimization.cpp.o
+[ 92%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/gradient_optimizer_node.dir/src/traj_optimization_bridge.cpp.o
+Scanning dependencies of target traj_opt_bridge
+[ 93%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/traj_opt_bridge.dir/src/wrapper/pybind_wrapper.cpp.o
+[ 93%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/traj_opt_bridge.dir/src/traj_generator.cpp.o
+[ 93%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/traj_opt_bridge.dir/src/gradient_optimizer.cpp.o
+[ 94%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/traj_opt_bridge.dir/src/traj_optimization.cpp.o
+[ 94%] Building CXX object Policy/Aeroseek/gradient_optimizer/CMakeFiles/traj_opt_bridge.dir/src/traj_optimization_bridge.cpp.o
+[ 94%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/gradient_optimizer/gradient_optimizer_node
+[ 94%] Linking CXX shared module /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/python3/dist-packages/traj_opt_bridge.cpython-38-x86_64-linux-gnu.so
+[ 94%] Built target gradient_optimizer_node
+Scanning dependencies of target AirLib
+[ 94%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/api/RpcLibClientBase.cpp.o
+[ 94%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/api/RpcLibServerBase.cpp.o
+[ 94%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/common/common_utils/FileSystem.cpp.o
+[ 95%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/safety/ObstacleMap.cpp.o
+[ 95%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/safety/SafetyEval.cpp.o
+[ 95%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/car/api/CarRpcLibClient.cpp.o
+[ 95%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/car/api/CarRpcLibServer.cpp.o
+[ 96%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibClient.cpp.o
+[ 96%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibServer.cpp.o
+[ 96%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/multirotor/api/MultirotorApiBase.cpp.o
+[ 96%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibClient.cpp.o
+[ 97%] Building CXX object Simulator/airsim_ros_pkgs/AirLib/CMakeFiles/AirLib.dir/__/__/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibServer.cpp.o
+[ 97%] Built target traj_opt_bridge
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/common/common_utils/FileSystem.cpp: In static member function ‘static std::string common_utils::FileSystem::getExecutableFolder()’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/common/common_utils/FileSystem.cpp:129:13: warning: ignoring return value of ‘ssize_t readlink(const char*, char*, size_t)’, declared with attribute warn_unused_result [-Wunused-result]
+  129 |     readlink("/proc/self/exe", szPath, sizeof(szPath));
+      |     ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/safety/SafetyEval.cpp: In member function ‘void msr::airlib::SafetyEval::setSafety(msr::airlib::SafetyEval::SafetyViolationType, float, msr::airlib::SafetyEval::ObsAvoidanceStrategy, const Vector3r&, float, float, float)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/safety/SafetyEval.cpp:243:27: warning: implicitly-declared ‘constexpr common_utils::EnumFlags<msr::airlib::SafetyEval::SafetyViolationType_>& common_utils::EnumFlags<msr::airlib::SafetyEval::SafetyViolationType_>::operator=(const common_utils::EnumFlags<msr::airlib::SafetyEval::SafetyViolationType_>&)’ is deprecated [-Wdeprecated-copy]
+  243 |         enable_reasons_ = enable_reasons;
+      |                           ^~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/safety/SafetyEval.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/safety/SafetyEval.cpp:7:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/common/common_utils/EnumFlags.hpp:29:5: note: because ‘common_utils::EnumFlags<msr::airlib::SafetyEval::SafetyViolationType_>’ has user-provided ‘common_utils::EnumFlags<TEnum, TUnderlying>::EnumFlags(const common_utils::EnumFlags<TEnum, TUnderlying>&) [with TEnum = msr::airlib::SafetyEval::SafetyViolationType_; TUnderlying = unsigned int]’
+   29 |     EnumFlags(const EnumFlags& original)
+      |     ^~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp:12,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorApiBase.cpp:7:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp:12,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/multirotor/api/MultirotorRpcLibClient.hpp:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibClient.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/api/RpcLibClientBase.cpp:30:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/api/RpcLibClientBase.cpp:30:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/ApiProvider.hpp:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/RpcLibServerBase.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/api/RpcLibServerBase.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/car/api/CarApiBase.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/car/api/CarRpcLibClient.hpp:10,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/car/api/CarRpcLibClient.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/computervision/api/ComputerVisionApiBase.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/computervision/api/ComputerVisionRpcLibClient.hpp:10,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibClient.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibClient.cpp:27:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibClient.cpp:27:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/ApiProvider.hpp:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/RpcLibServerBase.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/computervision/api/ComputerVisionRpcLibServer.hpp:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibServer.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/ApiProvider.hpp:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/RpcLibServerBase.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/car/api/CarRpcLibServer.hpp:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/car/api/CarRpcLibServer.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/api/RpcLibServerBase.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/api/RpcLibServerBase.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/ApiProvider.hpp:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/RpcLibServerBase.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/vehicles/multirotor/api/MultirotorRpcLibServer.hpp:9,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibServer.cpp:10:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::MarLocUwbReturnMessage msr::airlib::VehicleApiBase::getUWBData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:293:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  293 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp: In member function ‘virtual msr::airlib::WifiReturnMessage msr::airlib::VehicleApiBase::getWifiData(const string&) const’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/VehicleApiBase.hpp:367:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  367 |                     for (int itId = 0; itId < output.beaconsActiveID.size(); itId++) {
+      |                                        ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/car/api/CarRpcLibClient.cpp:28:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/car/api/CarRpcLibClient.cpp:28:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibClient.cpp:28:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/client.h:11,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibClient.cpp:28:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibServer.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/computervision/api/ComputerVisionRpcLibServer.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/car/api/CarRpcLibServer.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/car/api/CarRpcLibServer.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:15,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibServer.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp: In function ‘void clmdep_msgpack::v1::operator<<(clmdep_msgpack::v2::object&, const msgpack_object&)’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object.hpp:656:34: warning: ‘void* memcpy(void*, const void*, size_t)’ copying an object of non-trivial type ‘struct clmdep_msgpack::v2::object’ from an array of ‘const msgpack_object’ {aka ‘const struct msgpack_object’} [-Wclass-memaccess]
+  656 |     std::memcpy(&o, &v, sizeof(v));
+      |                                  ^
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_fwd.hpp:17,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/adaptor/adaptor_base_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base_decl.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/adaptor/adaptor_base.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v1/object_decl.hpp:16,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object_decl.hpp:14,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/object.hpp:13,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack.hpp:23,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/server.h:7,
+                 from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/vehicles/multirotor/api/MultirotorRpcLibServer.cpp:24:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/external/rpclib/rpclib-2.3.1/include/rpc/msgpack/v2/object_fwd.hpp:23:8: note: ‘struct clmdep_msgpack::v2::object’ declared here
+   23 | struct object : v1::object {
+      |        ^~~~~~
+In file included from /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/AirsimLib/AirLib/src/api/RpcLibServerBase.cpp:31:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/RpcLibAdaptorsBase.hpp: In static member function ‘static _Res std::_Function_handler<_Res(_ArgTypes ...), _Functor>::_M_invoke(const std::_Any_data&, _ArgTypes&& ...) [with _Res = std::unique_ptr<clmdep_msgpack::v1::object_handle>; _Functor = rpc::detail::dispatcher::bind(const string&, F, const rpc::detail::tags::void_result&, const rpc::detail::tags::nonzero_arg&) [with F = msr::airlib::RpcLibServerBase::RpcLibServerBase(msr::airlib::ApiProvider*, const string&, uint16_t)::<lambda(const string&, const string&, msr::airlib_rpclib::RpcLibAdaptorsBase::EchoData)>]::<lambda(const clmdep_msgpack::v2::object&)>; _ArgTypes = {const clmdep_msgpack::v2::object&}]’:
+/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src/Simulator/airsim_ros_pkgs/../../AirsimLib/AirLib/include/api/RpcLibAdaptorsBase.hpp:726:16: warning: ‘args_real.msr::airlib_rpclib::RpcLibAdaptorsBase::EchoData::time_stamp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  726 |         struct EchoData {
+      |                ^~~~~~~~
+[ 97%] Linking CXX static library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libAirLib.a
+[ 97%] Built target AirLib
+Scanning dependencies of target airsim_ros_wrapper
+[ 98%] Building CXX object Simulator/airsim_ros_pkgs/CMakeFiles/airsim_ros_wrapper.dir/src/airsim_ros_wrapper.cpp.o
+[ 98%] Linking CXX shared library /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/libairsim_ros_wrapper.so
+[ 98%] Built target airsim_ros_wrapper
+Scanning dependencies of target airsim_node
+[100%] Building CXX object Simulator/airsim_ros_pkgs/CMakeFiles/airsim_node.dir/src/airsim_node.cpp.o
+[100%] Linking CXX executable /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel/lib/airsim_ros_pkgs/airsim_node
+[100%] Built target airsim_node
+Base path: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main
+Source space: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src
+Build space: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/build
+Devel space: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel
+Install space: /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/install
+####
+#### Running command: "cmake /mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/src -DCATKIN_DEVEL_PREFIX=/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/devel -DCMAKE_INSTALL_PREFIX=/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/install -G Unix Makefiles" in "/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/build"
+####
+####
+#### Running command: "make -j20 -l20" in "/mnt/c/Users/maofa/Desktop/Fzx_Areosim_reproducion/Aeroseek_Airsim_ROS-main/Aeroseek_Airsim_ROS-main/build"
+####

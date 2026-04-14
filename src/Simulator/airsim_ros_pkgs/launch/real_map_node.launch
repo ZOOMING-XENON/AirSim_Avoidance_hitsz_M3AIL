@@ -1,0 +1,22 @@
+<launch>
+    <arg name="cx" default="321.4889831542969"/>
+    <arg name="cy" default="240.24530029296875"/>
+    <arg name="fx" default="382.4879150390625"/>
+    <arg name="fy" default="382.4879150390625"/>
+    <arg name="min_depth" default="0.003"/>
+    <arg name="max_depth" default="20"/>
+    <arg name="odom_topic" default="/vins_fusion/imu_propagate"/>
+    <arg name="depth_topic" default="/camera/depth/image_rect_raw"/>
+    <node name="real_map_node" pkg="airsim_ros_pkgs" type="real_map_node" output="screen">
+        <param name="cx" value="$(arg cx)" />
+        <param name="cy" value="$(arg cy)" />
+        <param name="fx" value="$(arg fx)" />
+        <param name="fy" value="$(arg fy)" />
+
+        <param name="odom_topic" type="string" value="$(arg odom_topic)" />
+        <param name="depth_topic" type="string" value="$(arg depth_topic)" />
+
+        <param name="min_depth" value="$(arg min_depth)" />
+        <param name="max_depth" value="$(arg max_depth)" />
+    </node>
+</launch>

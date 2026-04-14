@@ -1,0 +1,8 @@
+<launch>
+    <arg name="depth_topic" default="/airsim_node/drone_1/front_center/DepthPlanner"/>
+    <arg name="max_depth" default="40"/>
+    <node name="airsim_map_node" pkg="airsim_ros_pkgs" type="airsim_map_node" output="screen">
+        <param name="depth_topic" type="string" value="$(arg depth_topic)" />
+        <param name="max_depth" value="$(arg max_depth)" />
+    </node>
+</launch>

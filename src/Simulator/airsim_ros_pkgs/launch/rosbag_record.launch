@@ -1,0 +1,13 @@
+<launch>
+  <arg name="output_dir" default="$(env HOME)/rosbags" />
+  <arg name="filename" default="airsim_octomap_recording" />
+  <node pkg="rosbag" type="record" name="rosbag_recorder" output="screen"
+        args="-O $(arg output_dir)/$(arg filename).bag 
+              /airsim_node/drone_1/front_center/DepthPlanner/pointcloud
+              /tf
+              /tf_static
+              /occupied_cells_vis_array
+              /octomap_point_cloud_centers
+              /airsim_node/drone_1/odom_path
+              /airsim_node/drone_1/odom_local_ros" />
+</launch>

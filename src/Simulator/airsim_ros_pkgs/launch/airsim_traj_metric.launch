@@ -1,0 +1,14 @@
+<launch>
+	<node name="airsim_traj_metric" pkg="airsim_ros_pkgs" type="airsim_traj_metric" output="screen">
+        <param name="imu_topic" type="string" value="/airsim_node/drone_1/imu/Imu" />
+        <param name="odom_topic" type="string" value="/airsim_node/drone_1/odom_local_ros" />
+        <param name="path_topic" type="string" value="/airsim_node/drone_1/odom_path" />
+        <param name="metirc_topic" type="string" value="/airsim_node/drone_1/traj_metric" />
+        <param name="arrived_topic" type="string" value="/airsim_node/drone_1/arrived" />
+        <param name="goal_set_topic" type="string" value="/move_base_simple/goal" />
+        <param name="need_judge" type="bool" value="true" />
+        <param name="goal_height" type="double" value="2" />
+        <param name="goal_threshold" type="double" value="4" />
+        <param name="dt" type="double" value="0.1" />
+    </node>
+</launch>

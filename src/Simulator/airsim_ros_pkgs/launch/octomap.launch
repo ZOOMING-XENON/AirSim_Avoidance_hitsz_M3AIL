@@ -1,0 +1,13 @@
+<launch>
+  <node pkg="octomap_server" type="octomap_server_node" name="octomap_server">
+    <remap from="cloud_in" to="/airsim_node/drone_1/front_center/DepthPlanner/pointcloud" />
+    <param name="frame_id" value="world_ros" />
+    <param name="resolution" value="0.2" />
+    <param name="sensor_model/max_range" value="250" />
+    <param name="sensor_model/hit" value="0.7" />
+    <param name="sensor_model/miss" value="0.4" />
+    <param name="sensor_model/min" value="0.12" />
+    <param name="sensor_model/max" value="0.97" />
+    <param name="latch_multires_map" value="true" />
+  </node>
+</launch>
